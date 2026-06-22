@@ -1,0 +1,8 @@
+# PowerShell (pakai here-string)
+@"
+*.log
+bin/Apache/logs/
+logs/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
+
+git add .gitignore
