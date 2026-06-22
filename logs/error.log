@@ -1,0 +1,222 @@
+[Tue Jun 13 22:05:21.199132 2023] [mpm_winnt:notice] [pid 5404:tid 376] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 22:05:21.199132 2023] [mpm_winnt:notice] [pid 5404:tid 376] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 22:05:21.199132 2023] [core:notice] [pid 5404:tid 376] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 22:05:21.199132 2023] [mpm_winnt:notice] [pid 5404:tid 376] AH00418: Parent: Created child process 9876
+[Tue Jun 13 22:05:21.558462 2023] [mpm_winnt:notice] [pid 9876:tid 404] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 22:06:54.721453 2023] [mpm_winnt:notice] [pid 5404:tid 376] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 22:06:56.741598 2023] [mpm_winnt:notice] [pid 9876:tid 404] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 22:06:56.788446 2023] [mpm_winnt:notice] [pid 5404:tid 376] AH00430: Parent: Child process 9876 exited successfully.
+[Tue Jun 13 22:06:57.626445 2023] [mpm_winnt:notice] [pid 13836:tid 396] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 22:06:57.626445 2023] [mpm_winnt:notice] [pid 13836:tid 396] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 22:06:57.626445 2023] [core:notice] [pid 13836:tid 396] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 22:06:57.642065 2023] [mpm_winnt:notice] [pid 13836:tid 396] AH00418: Parent: Created child process 13844
+[Tue Jun 13 22:06:58.001380 2023] [mpm_winnt:notice] [pid 13844:tid 404] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 22:07:10.810226 2023] [core:error] [pid 13844:tid 1160] (20024)The given path is misformatted or contained invalid characters: [client ::1:53729] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Tue Jun 13 22:11:07.368629 2023] [mpm_winnt:notice] [pid 13836:tid 396] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 22:11:09.378432 2023] [mpm_winnt:notice] [pid 13844:tid 404] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 22:11:09.431799 2023] [mpm_winnt:notice] [pid 13836:tid 396] AH00430: Parent: Child process 13844 exited successfully.
+[Tue Jun 13 22:12:45.262635 2023] [mpm_winnt:notice] [pid 13456:tid 400] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 22:12:45.263632 2023] [mpm_winnt:notice] [pid 13456:tid 400] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 22:12:45.263632 2023] [core:notice] [pid 13456:tid 400] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 22:12:45.266624 2023] [mpm_winnt:notice] [pid 13456:tid 400] AH00418: Parent: Created child process 11020
+[Tue Jun 13 22:12:45.637441 2023] [mpm_winnt:notice] [pid 11020:tid 416] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 22:31:12.390278 2023] [mpm_winnt:notice] [pid 13456:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 22:31:14.419121 2023] [mpm_winnt:notice] [pid 11020:tid 416] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 22:31:14.450370 2023] [mpm_winnt:notice] [pid 13456:tid 400] AH00430: Parent: Child process 11020 exited successfully.
+[Tue Jun 13 22:31:15.404269 2023] [mpm_winnt:notice] [pid 6784:tid 380] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 22:31:15.404269 2023] [mpm_winnt:notice] [pid 6784:tid 380] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 22:31:15.404269 2023] [core:notice] [pid 6784:tid 380] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 22:31:15.404269 2023] [mpm_winnt:notice] [pid 6784:tid 380] AH00418: Parent: Created child process 8684
+[Tue Jun 13 22:31:15.763559 2023] [mpm_winnt:notice] [pid 8684:tid 408] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:33:25.575735 2023] [mpm_winnt:notice] [pid 6784:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 23:33:27.601339 2023] [mpm_winnt:notice] [pid 8684:tid 408] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 23:33:27.654748 2023] [mpm_winnt:notice] [pid 6784:tid 380] AH00430: Parent: Child process 8684 exited successfully.
+[Tue Jun 13 23:33:28.769122 2023] [mpm_winnt:notice] [pid 7712:tid 416] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 23:33:28.769122 2023] [mpm_winnt:notice] [pid 7712:tid 416] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 23:33:28.769122 2023] [core:notice] [pid 7712:tid 416] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 23:33:28.772114 2023] [mpm_winnt:notice] [pid 7712:tid 416] AH00418: Parent: Created child process 11884
+[Tue Jun 13 23:33:29.219443 2023] [mpm_winnt:notice] [pid 11884:tid 420] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:34:21.559874 2023] [core:error] [pid 11884:tid 1180] (20024)The given path is misformatted or contained invalid characters: [client ::1:50908] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Tue Jun 13 23:36:04.639202 2023] [mpm_winnt:notice] [pid 7712:tid 416] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 23:36:06.659955 2023] [mpm_winnt:notice] [pid 11884:tid 420] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 23:36:06.709665 2023] [mpm_winnt:notice] [pid 7712:tid 416] AH00430: Parent: Child process 11884 exited successfully.
+[Tue Jun 13 23:36:07.568151 2023] [mpm_winnt:notice] [pid 3768:tid 420] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 23:36:07.568151 2023] [mpm_winnt:notice] [pid 3768:tid 420] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 23:36:07.568151 2023] [core:notice] [pid 3768:tid 420] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 23:36:07.570796 2023] [mpm_winnt:notice] [pid 3768:tid 420] AH00418: Parent: Created child process 14600
+[Tue Jun 13 23:36:07.951823 2023] [mpm_winnt:notice] [pid 14600:tid 404] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:36:44.462644 2023] [mpm_winnt:notice] [pid 3768:tid 420] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 23:36:56.575761 2023] [mpm_winnt:notice] [pid 14600:tid 404] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 23:36:56.615222 2023] [mpm_winnt:notice] [pid 3768:tid 420] AH00430: Parent: Child process 14600 exited successfully.
+[Tue Jun 13 23:36:57.512613 2023] [mpm_winnt:notice] [pid 13436:tid 388] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 23:36:57.512613 2023] [mpm_winnt:notice] [pid 13436:tid 388] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 23:36:57.512613 2023] [core:notice] [pid 13436:tid 388] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 23:36:57.515593 2023] [mpm_winnt:notice] [pid 13436:tid 388] AH00418: Parent: Created child process 10480
+[Tue Jun 13 23:36:57.913824 2023] [mpm_winnt:notice] [pid 10480:tid 436] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:38:16.223598 2023] [mpm_winnt:notice] [pid 13436:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 23:38:18.239150 2023] [mpm_winnt:notice] [pid 10480:tid 436] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 23:38:18.287784 2023] [mpm_winnt:notice] [pid 13436:tid 388] AH00430: Parent: Child process 10480 exited successfully.
+[Tue Jun 13 23:38:19.246359 2023] [mpm_winnt:notice] [pid 14840:tid 400] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 23:38:19.246359 2023] [mpm_winnt:notice] [pid 14840:tid 400] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 23:38:19.246359 2023] [core:notice] [pid 14840:tid 400] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 23:38:19.249360 2023] [mpm_winnt:notice] [pid 14840:tid 400] AH00418: Parent: Created child process 5812
+[Tue Jun 13 23:38:19.594147 2023] [mpm_winnt:notice] [pid 5812:tid 404] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:38:39.758977 2023] [mpm_winnt:notice] [pid 14840:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 23:38:54.500501 2023] [mpm_winnt:notice] [pid 5812:tid 404] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 23:38:54.536410 2023] [mpm_winnt:notice] [pid 14840:tid 400] AH00430: Parent: Child process 5812 exited successfully.
+[Tue Jun 13 23:38:55.404041 2023] [mpm_winnt:notice] [pid 6256:tid 400] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 23:38:55.404041 2023] [mpm_winnt:notice] [pid 6256:tid 400] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 23:38:55.404041 2023] [core:notice] [pid 6256:tid 400] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 23:38:55.410391 2023] [mpm_winnt:notice] [pid 6256:tid 400] AH00418: Parent: Created child process 12708
+[Tue Jun 13 23:38:55.913548 2023] [mpm_winnt:notice] [pid 12708:tid 392] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:42:13.807545 2023] [mpm_winnt:notice] [pid 6256:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 23:42:15.843687 2023] [mpm_winnt:notice] [pid 12708:tid 392] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 23:42:15.873603 2023] [mpm_winnt:notice] [pid 6256:tid 400] AH00430: Parent: Child process 12708 exited successfully.
+[Tue Jun 13 23:42:16.904454 2023] [mpm_winnt:notice] [pid 5620:tid 388] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 23:42:16.904454 2023] [mpm_winnt:notice] [pid 5620:tid 388] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 23:42:16.904454 2023] [core:notice] [pid 5620:tid 388] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 23:42:16.907445 2023] [mpm_winnt:notice] [pid 5620:tid 388] AH00418: Parent: Created child process 13088
+[Tue Jun 13 23:42:17.288434 2023] [mpm_winnt:notice] [pid 13088:tid 400] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:42:44.749917 2023] [mpm_winnt:notice] [pid 5620:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 23:43:14.763248 2023] [mpm_winnt:notice] [pid 5620:tid 388] AH00431: Parent: Forcing termination of child process 13088
+[Tue Jun 13 23:43:15.593035 2023] [mpm_winnt:notice] [pid 12568:tid 388] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 23:43:15.593035 2023] [mpm_winnt:notice] [pid 12568:tid 388] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 23:43:15.593035 2023] [core:notice] [pid 12568:tid 388] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 23:43:15.593035 2023] [mpm_winnt:notice] [pid 12568:tid 388] AH00418: Parent: Created child process 10296
+[Tue Jun 13 23:43:15.946486 2023] [mpm_winnt:notice] [pid 10296:tid 404] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:46:45.723413 2023] [core:error] [pid 10296:tid 1176] (20024)The given path is misformatted or contained invalid characters: [client ::1:56771] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Tue Jun 13 23:51:52.109219 2023] [mpm_winnt:notice] [pid 12568:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 23:51:54.142431 2023] [mpm_winnt:notice] [pid 10296:tid 404] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 23:51:54.172506 2023] [mpm_winnt:notice] [pid 12568:tid 388] AH00430: Parent: Child process 10296 exited successfully.
+[Tue Jun 13 23:51:55.202404 2023] [mpm_winnt:notice] [pid 13944:tid 400] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 23:51:55.202404 2023] [mpm_winnt:notice] [pid 13944:tid 400] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 23:51:55.202404 2023] [core:notice] [pid 13944:tid 400] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 23:51:55.212354 2023] [mpm_winnt:notice] [pid 13944:tid 400] AH00418: Parent: Created child process 15104
+[Tue Jun 13 23:51:55.712194 2023] [mpm_winnt:notice] [pid 15104:tid 416] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:54:37.708419 2023] [mpm_winnt:notice] [pid 13944:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 13 23:54:39.730992 2023] [mpm_winnt:notice] [pid 15104:tid 416] AH00364: Child: All worker threads have exited.
+[Tue Jun 13 23:54:39.779634 2023] [mpm_winnt:notice] [pid 13944:tid 400] AH00430: Parent: Child process 15104 exited successfully.
+[Tue Jun 13 23:54:40.640001 2023] [mpm_winnt:notice] [pid 6512:tid 396] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Tue Jun 13 23:54:40.640001 2023] [mpm_winnt:notice] [pid 6512:tid 396] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Tue Jun 13 23:54:40.640001 2023] [core:notice] [pid 6512:tid 396] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Tue Jun 13 23:54:40.642993 2023] [mpm_winnt:notice] [pid 6512:tid 396] AH00418: Parent: Created child process 13784
+[Tue Jun 13 23:54:41.012678 2023] [mpm_winnt:notice] [pid 13784:tid 424] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 13 23:55:24.361751 2023] [core:error] [pid 13784:tid 1148] (20024)The given path is misformatted or contained invalid characters: [client ::1:51106] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Tue Jun 13 23:55:49.121799 2023] [core:error] [pid 13784:tid 1184] (20024)The given path is misformatted or contained invalid characters: [client ::1:57078] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 00:34:15.539387 2023] [core:error] [pid 13784:tid 1124] (20024)The given path is misformatted or contained invalid characters: [client ::1:51000] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 01:28:42.752328 2023] [core:error] [pid 13784:tid 1132] (20024)The given path is misformatted or contained invalid characters: [client ::1:52767] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 01:41:36.966221 2023] [core:error] [pid 13784:tid 1156] (20024)The given path is misformatted or contained invalid characters: [client ::1:61735] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 01:54:37.648202 2023] [core:error] [pid 13784:tid 1188] (20024)The given path is misformatted or contained invalid characters: [client ::1:60781] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 02:04:23.119151 2023] [core:error] [pid 13784:tid 1140] (20024)The given path is misformatted or contained invalid characters: [client ::1:56928] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 02:08:08.355798 2023] [core:error] [pid 13784:tid 1112] (20024)The given path is misformatted or contained invalid characters: [client ::1:62776] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 02:08:56.188820 2023] [core:error] [pid 13784:tid 1104] (20024)The given path is misformatted or contained invalid characters: [client ::1:53481] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 02:09:31.586558 2023] [core:error] [pid 13784:tid 1168] (20024)The given path is misformatted or contained invalid characters: [client ::1:58691] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 02:43:55.873495 2023] [mpm_winnt:notice] [pid 6512:tid 396] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 14 02:43:57.897601 2023] [mpm_winnt:notice] [pid 13784:tid 424] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 02:43:58.294162 2023] [mpm_winnt:notice] [pid 6512:tid 396] AH00430: Parent: Child process 13784 exited successfully.
+[Wed Jun 14 02:44:00.639393 2023] [mpm_winnt:notice] [pid 14164:tid 392] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 02:44:00.639393 2023] [mpm_winnt:notice] [pid 14164:tid 392] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 02:44:00.639393 2023] [core:notice] [pid 14164:tid 392] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 02:44:00.642389 2023] [mpm_winnt:notice] [pid 14164:tid 392] AH00418: Parent: Created child process 13936
+[Wed Jun 14 02:44:00.979790 2023] [mpm_winnt:notice] [pid 13936:tid 392] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 14 02:44:43.092197 2023] [core:error] [pid 13936:tid 1188] (20024)The given path is misformatted or contained invalid characters: [client ::1:65124] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 02:50:44.970766 2023] [core:error] [pid 13936:tid 1156] (20024)The given path is misformatted or contained invalid characters: [client ::1:57084] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 02:53:07.992174 2023] [mpm_winnt:notice] [pid 14164:tid 392] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 14 02:53:10.008524 2023] [mpm_winnt:notice] [pid 13936:tid 392] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 02:53:10.086486 2023] [mpm_winnt:notice] [pid 14164:tid 392] AH00430: Parent: Child process 13936 exited successfully.
+[Wed Jun 14 02:53:11.006705 2023] [mpm_winnt:notice] [pid 4348:tid 396] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 02:53:11.006705 2023] [mpm_winnt:notice] [pid 4348:tid 396] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 02:53:11.006705 2023] [core:notice] [pid 4348:tid 396] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 02:53:11.006705 2023] [mpm_winnt:notice] [pid 4348:tid 396] AH00418: Parent: Created child process 14776
+[Wed Jun 14 02:53:11.366012 2023] [mpm_winnt:notice] [pid 14776:tid 424] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 14 02:53:38.700335 2023] [core:error] [pid 14776:tid 1188] (20024)The given path is misformatted or contained invalid characters: [client ::1:62396] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 02:55:16.351879 2023] [mpm_winnt:notice] [pid 4348:tid 396] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 14 02:55:18.375970 2023] [mpm_winnt:notice] [pid 14776:tid 424] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 02:55:18.423868 2023] [mpm_winnt:notice] [pid 4348:tid 396] AH00430: Parent: Child process 14776 exited successfully.
+[Wed Jun 14 02:55:19.312352 2023] [mpm_winnt:notice] [pid 8048:tid 400] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 02:55:19.312352 2023] [mpm_winnt:notice] [pid 8048:tid 400] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 02:55:19.312352 2023] [core:notice] [pid 8048:tid 400] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 02:55:19.312352 2023] [mpm_winnt:notice] [pid 8048:tid 400] AH00418: Parent: Created child process 5956
+[Wed Jun 14 02:55:19.706143 2023] [mpm_winnt:notice] [pid 5956:tid 392] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 14 02:55:49.468141 2023] [core:error] [pid 5956:tid 1192] (20024)The given path is misformatted or contained invalid characters: [client ::1:50404] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 02:58:12.473434 2023] [mpm_winnt:notice] [pid 8048:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 14 02:58:14.495984 2023] [mpm_winnt:notice] [pid 5956:tid 392] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 02:58:14.605212 2023] [mpm_winnt:notice] [pid 8048:tid 400] AH00430: Parent: Child process 5956 exited successfully.
+[Wed Jun 14 02:58:15.373182 2023] [mpm_winnt:notice] [pid 3404:tid 388] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 02:58:15.373182 2023] [mpm_winnt:notice] [pid 3404:tid 388] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 02:58:15.373182 2023] [core:notice] [pid 3404:tid 388] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 02:58:15.373182 2023] [mpm_winnt:notice] [pid 3404:tid 388] AH00418: Parent: Created child process 4720
+[Wed Jun 14 02:58:15.732496 2023] [mpm_winnt:notice] [pid 4720:tid 404] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 14 02:58:34.213356 2023] [core:error] [pid 4720:tid 1160] (20024)The given path is misformatted or contained invalid characters: [client ::1:58963] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:13:18.468356 2023] [core:error] [pid 4720:tid 1172] (20024)The given path is misformatted or contained invalid characters: [client ::1:57217] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:19:37.716887 2023] [core:error] [pid 4720:tid 1180] (20024)The given path is misformatted or contained invalid characters: [client ::1:52874] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:22:01.424267 2023] [core:error] [pid 4720:tid 1164] (20024)The given path is misformatted or contained invalid characters: [client ::1:60223] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:23:36.906057 2023] [core:error] [pid 4720:tid 1148] (20024)The given path is misformatted or contained invalid characters: [client ::1:52742] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:26:57.920671 2023] [core:error] [pid 4720:tid 1188] (20024)The given path is misformatted or contained invalid characters: [client ::1:63023] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:28:17.900724 2023] [core:error] [pid 4720:tid 1180] (20024)The given path is misformatted or contained invalid characters: [client ::1:63763] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:28:45.880039 2023] [core:error] [pid 4720:tid 1176] (20024)The given path is misformatted or contained invalid characters: [client ::1:54359] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:37:13.978944 2023] [core:error] [pid 4720:tid 1164] (20024)The given path is misformatted or contained invalid characters: [client ::1:58028] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:41:19.512659 2023] [mpm_winnt:crit] [pid 4720:tid 404] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Jun 14 03:41:19.512659 2023] [mpm_winnt:warn] [pid 4720:tid 1760] (OS 995)The I/O operation has been aborted because of either a thread exit or an application request.  : AH00341: winnt_accept: Asynchronous AcceptEx failed.
+[Wed Jun 14 03:41:19.512659 2023] [mpm_winnt:warn] [pid 4720:tid 1576] (OS 995)The I/O operation has been aborted because of either a thread exit or an application request.  : AH00341: winnt_accept: Asynchronous AcceptEx failed.
+[Wed Jun 14 03:41:21.530045 2023] [mpm_winnt:notice] [pid 4720:tid 404] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 03:42:26.552250 2023] [core:warn] [pid 1152:tid 388] AH00098: pid file C:/Tnserver/bin/Apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Jun 14 03:42:26.611283 2023] [mpm_winnt:notice] [pid 1152:tid 388] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 03:42:26.611283 2023] [mpm_winnt:notice] [pid 1152:tid 388] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 03:42:26.611283 2023] [core:notice] [pid 1152:tid 388] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 03:42:26.614282 2023] [mpm_winnt:notice] [pid 1152:tid 388] AH00418: Parent: Created child process 3904
+[Wed Jun 14 03:42:26.999827 2023] [mpm_winnt:notice] [pid 3904:tid 392] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 14 03:42:45.211232 2023] [core:error] [pid 3904:tid 1160] (20024)The given path is misformatted or contained invalid characters: [client ::1:49342] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:47:27.095634 2023] [core:error] [pid 3904:tid 1164] (20024)The given path is misformatted or contained invalid characters: [client ::1:62256] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 03:48:26.529509 2023] [core:error] [pid 3904:tid 1172] (20024)The given path is misformatted or contained invalid characters: [client ::1:64629] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 09:41:35.949353 2023] [core:error] [pid 3904:tid 1176] (20024)The given path is misformatted or contained invalid characters: [client ::1:57259] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 10:23:09.792242 2023] [mpm_winnt:notice] [pid 1152:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 14 10:23:26.090594 2023] [mpm_winnt:notice] [pid 3904:tid 392] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 10:23:29.040922 2023] [mpm_winnt:notice] [pid 1152:tid 388] AH00430: Parent: Child process 3904 exited successfully.
+[Wed Jun 14 10:23:45.734710 2023] [mpm_winnt:notice] [pid 1480:tid 388] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 10:23:45.734710 2023] [mpm_winnt:notice] [pid 1480:tid 388] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 10:23:45.734710 2023] [core:notice] [pid 1480:tid 388] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 10:23:45.767770 2023] [mpm_winnt:notice] [pid 1480:tid 388] AH00418: Parent: Created child process 12124
+[Wed Jun 14 10:23:46.134304 2023] [mpm_winnt:notice] [pid 12124:tid 404] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 14 10:42:48.058788 2023] [core:error] [pid 12124:tid 1180] (20024)The given path is misformatted or contained invalid characters: [client ::1:52049] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 10:48:43.945458 2023] [core:error] [pid 12124:tid 1168] (20024)The given path is misformatted or contained invalid characters: [client ::1:60531] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 10:56:40.814666 2023] [core:error] [pid 12124:tid 1148] (20024)The given path is misformatted or contained invalid characters: [client ::1:58641] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Wed Jun 14 11:02:08.086888 2023] [mpm_winnt:notice] [pid 1480:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 14 11:02:10.116907 2023] [mpm_winnt:notice] [pid 12124:tid 404] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 11:02:10.163730 2023] [mpm_winnt:notice] [pid 1480:tid 388] AH00430: Parent: Child process 12124 exited successfully.
+[Wed Jun 14 17:58:30.486413 2023] [mpm_winnt:notice] [pid 8012:tid 388] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 17:58:30.486413 2023] [mpm_winnt:notice] [pid 8012:tid 388] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 17:58:30.486413 2023] [core:notice] [pid 8012:tid 388] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 17:58:30.517642 2023] [mpm_winnt:notice] [pid 8012:tid 388] AH00418: Parent: Created child process 10276
+[Wed Jun 14 17:58:30.845700 2023] [mpm_winnt:notice] [pid 10276:tid 404] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 14 17:59:00.185216 2023] [mpm_winnt:notice] [pid 8012:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 14 17:59:02.209542 2023] [mpm_winnt:notice] [pid 10276:tid 404] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 17:59:02.568820 2023] [mpm_winnt:notice] [pid 8012:tid 388] AH00430: Parent: Child process 10276 exited successfully.
+[Wed Jun 14 17:59:03.787609 2023] [mpm_winnt:notice] [pid 7024:tid 400] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 17:59:03.787609 2023] [mpm_winnt:notice] [pid 7024:tid 400] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 17:59:03.787609 2023] [core:notice] [pid 7024:tid 400] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 17:59:03.803268 2023] [mpm_winnt:notice] [pid 7024:tid 400] AH00418: Parent: Created child process 6416
+[Wed Jun 14 17:59:04.287489 2023] [mpm_winnt:notice] [pid 6416:tid 396] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 14 18:02:15.376215 2023] [mpm_winnt:notice] [pid 7024:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 14 18:02:17.406750 2023] [mpm_winnt:notice] [pid 6416:tid 396] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 18:02:17.484748 2023] [mpm_winnt:notice] [pid 7024:tid 400] AH00430: Parent: Child process 6416 exited successfully.
+[Wed Jun 14 18:04:48.302791 2023] [mpm_winnt:notice] [pid 7012:tid 388] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 18:04:48.302791 2023] [mpm_winnt:notice] [pid 7012:tid 388] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 18:04:48.302791 2023] [core:notice] [pid 7012:tid 388] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 18:04:48.305990 2023] [mpm_winnt:notice] [pid 7012:tid 388] AH00418: Parent: Created child process 2764
+[Wed Jun 14 18:04:48.637007 2023] [mpm_winnt:notice] [pid 2764:tid 404] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 14 18:05:31.535780 2023] [mpm_winnt:notice] [pid 7012:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 14 18:05:33.553138 2023] [mpm_winnt:notice] [pid 2764:tid 404] AH00364: Child: All worker threads have exited.
+[Wed Jun 14 18:05:33.578700 2023] [mpm_winnt:notice] [pid 7012:tid 388] AH00430: Parent: Child process 2764 exited successfully.
+[Wed Jun 14 18:05:34.427428 2023] [mpm_winnt:notice] [pid 9748:tid 388] AH00455: Apache/2.4.57 (Win64) PHP/7.4.33 configured -- resuming normal operations
+[Wed Jun 14 18:05:34.428423 2023] [mpm_winnt:notice] [pid 9748:tid 388] AH00456: Apache Lounge VS17 Server built: May 31 2023 10:48:22
+[Wed Jun 14 18:05:34.428423 2023] [core:notice] [pid 9748:tid 388] AH00094: Command line: 'C:\\Tnserver\\bin\\Apache\\bin\\httpd.exe -d C:/Tnserver/bin/Apache'
+[Wed Jun 14 18:05:34.431416 2023] [mpm_winnt:notice] [pid 9748:tid 388] AH00418: Parent: Created child process 7888
+[Wed Jun 14 18:05:34.765247 2023] [mpm_winnt:notice] [pid 7888:tid 416] AH00354: Child: Starting 64 worker threads.
+[Thu Jun 15 09:05:02.550990 2023] [core:error] [pid 7888:tid 1180] (20024)The given path is misformatted or contained invalid characters: [client ::1:61826] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Thu Jun 15 09:07:19.903542 2023] [core:error] [pid 7888:tid 1176] (20024)The given path is misformatted or contained invalid characters: [client ::1:51013] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Thu Jun 15 09:08:20.741153 2023] [core:error] [pid 7888:tid 1200] (20024)The given path is misformatted or contained invalid characters: [client ::1:56854] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Thu Jun 15 09:08:52.646062 2023] [core:error] [pid 7888:tid 1156] (20024)The given path is misformatted or contained invalid characters: [client ::1:63810] AH00127: Cannot map GET /develover/https://via.placeholder.com/500 HTTP/1.1 to file, referer: http://localhost/develover/dashboard/exsampel
+[Thu Jun 15 09:14:14.633034 2023] [mpm_winnt:notice] [pid 9748:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Jun 15 09:14:16.663795 2023] [mpm_winnt:notice] [pid 7888:tid 416] AH00364: Child: All worker threads have exited.
+[Thu Jun 15 09:14:17.663495 2023] [mpm_winnt:notice] [pid 9748:tid 388] AH00430: Parent: Child process 7888 exited successfully.

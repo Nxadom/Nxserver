@@ -1,0 +1,15 @@
+[Sun May 17 19:43:33.365361 2026] [authz_core:error] [pid 7564:tid 1348] [client 127.0.0.1:60752] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/
+[Sun May 17 19:43:36.591360 2026] [authz_core:error] [pid 7564:tid 1332] [client 127.0.0.1:54695] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/beranda
+[Sun May 17 19:43:37.636184 2026] [authz_core:error] [pid 7564:tid 1332] [client 127.0.0.1:54695] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/about
+[Sun May 17 19:43:39.810025 2026] [authz_core:error] [pid 7564:tid 1332] [client 127.0.0.1:54695] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/blog
+[Sun May 17 19:43:41.250194 2026] [authz_core:error] [pid 7564:tid 1332] [client 127.0.0.1:54695] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/about
+[Sun May 17 19:43:42.172224 2026] [authz_core:error] [pid 7564:tid 1332] [client 127.0.0.1:54695] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/beranda
+[Sun May 17 19:43:44.655883 2026] [authz_core:error] [pid 7564:tid 1332] [client 127.0.0.1:54695] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/about
+[Sun May 17 19:43:46.355421 2026] [authz_core:error] [pid 7564:tid 1332] [client 127.0.0.1:54695] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/blog
+[Sun May 17 19:43:58.377184 2026] [authz_core:error] [pid 7564:tid 1336] [client 127.0.0.1:62737] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/blog
+[Sun May 17 19:44:11.662752 2026] [authz_core:error] [pid 7564:tid 1348] [client 127.0.0.1:52465] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/about
+[Sun May 17 19:44:14.746951 2026] [authz_core:error] [pid 7564:tid 1336] [client 127.0.0.1:52133] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/beranda
+[Sun May 17 19:44:54.504312 2026] [authz_core:error] [pid 7564:tid 1332] [client 127.0.0.1:52997] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/beranda
+[Sun May 17 19:45:31.404440 2026] [authz_core:error] [pid 7564:tid 1344] [client 127.0.0.1:56328] AH01630: client denied by server configuration: D:/Projects/web/App.js
+[Sun May 17 19:45:49.009939 2026] [authz_core:error] [pid 7564:tid 1348] [client 127.0.0.1:60211] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/beranda
+[Sun May 17 19:49:16.242890 2026] [authz_core:error] [pid 7564:tid 1332] [client 127.0.0.1:52377] AH01630: client denied by server configuration: D:/Projects/web/App.js, referer: http://devweb/beranda

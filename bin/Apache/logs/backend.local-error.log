@@ -1,0 +1,9 @@
+[Mon May 18 13:18:22.031376 2026] [authz_core:error] [pid 3132:tid 1312] [client 127.0.0.1:54978] AH01630: client denied by server configuration: C:/Tnserver/bin/Apache/icons, referer: http://backend.local/
+[Mon May 18 13:18:24.392656 2026] [authz_core:error] [pid 3132:tid 1312] [client 127.0.0.1:54978] AH01630: client denied by server configuration: C:/Tnserver/bin/Apache/icons, referer: http://backend.local/
+[Mon May 18 13:34:35.318417 2026] [authz_core:error] [pid 24056:tid 1332] [client 127.0.0.1:63166] AH01630: client denied by server configuration: C:/Tnserver/bin/Apache/icons, referer: http://backend.local/
+[Mon May 18 14:25:07.294879 2026] [authz_core:error] [pid 24056:tid 1332] [client 127.0.0.1:60336] AH01630: client denied by server configuration: D:/Projects/backend/App.js, referer: http://backend.local/
+[Mon May 18 14:25:10.178547 2026] [authz_core:error] [pid 24056:tid 1308] [client 127.0.0.1:58933] AH01630: client denied by server configuration: D:/Projects/backend/App.js, referer: http://backend.local/about
+[Mon May 18 14:25:11.392986 2026] [authz_core:error] [pid 24056:tid 1308] [client 127.0.0.1:58933] AH01630: client denied by server configuration: D:/Projects/backend/App.js, referer: http://backend.local/blog
+[Mon May 18 14:25:12.602247 2026] [authz_core:error] [pid 24056:tid 1308] [client 127.0.0.1:58933] AH01630: client denied by server configuration: D:/Projects/backend/App.js, referer: http://backend.local/beranda
+[Mon May 18 14:25:14.770049 2026] [authz_core:error] [pid 24056:tid 1308] [client 127.0.0.1:58933] AH01630: client denied by server configuration: D:/Projects/backend/App.js, referer: http://backend.local/beranda
+[Mon May 18 16:51:04.865568 2026] [authz_core:error] [pid 24056:tid 1080] [client 127.0.0.1:55955] AH01630: client denied by server configuration: D:/Projects/backend/App.js, referer: http://backend.local/

@@ -1,0 +1,16 @@
+--- File cleaned up by Wampserver installation or update ---
+2023-06-14T06:43:33.617800Z 0 [System] [MY-010116] [Server] c:\wamp64\bin\mysql\mysql8.0.31\bin\mysqld.exe (mysqld 8.0.31) starting as process 1476
+2023-06-14T06:43:33.644553Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2023-06-14T06:43:34.119815Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2023-06-14T06:43:34.502521Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2023-06-14T06:43:34.503441Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2023-06-14T06:43:34.539149Z 0 [System] [MY-010931] [Server] c:\wamp64\bin\mysql\mysql8.0.31\bin\mysqld.exe: ready for connections. Version: '8.0.31'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2023-06-14T06:44:18.150318Z 0 [System] [MY-013105] [Server] c:\wamp64\bin\mysql\mysql8.0.31\bin\mysqld.exe: Normal shutdown.
+2023-06-14T06:44:19.231305Z 0 [System] [MY-010910] [Server] c:\wamp64\bin\mysql\mysql8.0.31\bin\mysqld.exe: Shutdown complete (mysqld 8.0.31)  MySQL Community Server - GPL.
+2023-06-14T06:44:24.162888Z 0 [Warning] InnoDB: Resizing redo log from 2*3072 to 2*1280 pages, LSN=2766921
+2023-06-14T06:44:24.277330Z 0 [Warning] InnoDB: Starting to delete and rewrite log files.
+2023-06-14T06:44:24.831642Z 0 [Warning] InnoDB: New log files created, LSN=2766921
+2023-06-14T08:00:07.237726Z 0 [ERROR] Can't start server: Bind on TCP/IP port: No such file or directory
+2023-06-14T08:00:07.238398Z 0 [ERROR] Do you already have another mysqld server running on port: 3306 ?
+2023-06-14T08:00:07.238961Z 0 [ERROR] Aborting
+
