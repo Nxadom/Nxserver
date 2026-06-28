@@ -1,8 +1,15 @@
-# PowerShell (pakai here-string)
-@"
 *.log
 bin/Apache/logs/
 logs/
-"@ | Out-File -FilePath .gitignore -Encoding utf8
+bin/mysql/data/
+tmp/
+debug/
+bin/php/sessions/
+bin/php/temp/
+bin/phpmyadmin/tmp/
 
-git add .gitignore
+# MySQL debug symbols & static libs (terlalu besar, tidak dibutuhkan runtime)
+bin/mysql/bin/*.pdb
+bin/mysql/bin/*.lib
+bin/mysql/bin/*-debug.dll
+bin/mysql/lib/*.lib
